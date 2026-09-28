@@ -8,7 +8,7 @@ The platform allows users to place simulated buy and sell orders, manage portfol
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Mini Zerodha is a team-based software project designed to demonstrate how a trading platform can be built using backend engineering, databases, frontend development, algorithms, testing, and external integrations.
 
@@ -31,7 +31,7 @@ The planned platform consists of:
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 The main objectives of the project are:
 
@@ -47,7 +47,7 @@ The main objectives of the project are:
 
 ---
 
-## 💰 Paper Trading
+##  Paper Trading
 
 The platform uses **virtual money** instead of real money.
 
@@ -66,7 +66,7 @@ No real broker or stock exchange is connected to the system.
 
 ---
 
-# ⚙️ Current Backend Engine
+#  Current Backend Engine
 
 The current implementation focuses on the core backend trading engine.
 
@@ -131,7 +131,7 @@ The implementation uses Python heap data structures for the order book.
 
 ---
 
-# 💼 Portfolio Management
+#  Portfolio Management
 
 The portfolio module manages the user's trading account and holdings.
 
@@ -152,7 +152,7 @@ The portfolio calculates position values using current market prices.
 
 ---
 
-# 📊 Technical Indicators
+#  Technical Indicators
 
 The backend engine includes basic technical-analysis utilities.
 
@@ -180,7 +180,7 @@ Provides a basic trend indication based on moving-average values.
 
 ---
 
-# 🧪 Testing
+# Testing
 
 The project uses Python's built-in `unittest` framework.
 
